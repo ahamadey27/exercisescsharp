@@ -1,0 +1,15 @@
+/Users/alex/Documents/Github/exercisescsharp/OOP/OOP/bin/Debug/net8.0/OOP
+/Users/alex/Documents/Github/exercisescsharp/OOP/OOP/bin/Debug/net8.0/OOP.deps.json
+/Users/alex/Documents/Github/exercisescsharp/OOP/OOP/bin/Debug/net8.0/OOP.runtimeconfig.json
+/Users/alex/Documents/Github/exercisescsharp/OOP/OOP/bin/Debug/net8.0/OOP.dll
+/Users/alex/Documents/Github/exercisescsharp/OOP/OOP/bin/Debug/net8.0/OOP.pdb
+/Users/alex/Documents/Github/exercisescsharp/OOP/OOP/obj/Debug/net8.0/OOP.GeneratedMSBuildEditorConfig.editorconfig
+/Users/alex/Documents/Github/exercisescsharp/OOP/OOP/obj/Debug/net8.0/OOP.AssemblyInfoInputs.cache
+/Users/alex/Documents/Github/exercisescsharp/OOP/OOP/obj/Debug/net8.0/OOP.AssemblyInfo.cs
+/Users/alex/Documents/Github/exercisescsharp/OOP/OOP/obj/Debug/net8.0/OOP.csproj.CoreCompileInputs.cache
+/Users/alex/Documents/Github/exercisescsharp/OOP/OOP/obj/Debug/net8.0/OOP.sourcelink.json
+/Users/alex/Documents/Github/exercisescsharp/OOP/OOP/obj/Debug/net8.0/OOP.dll
+/Users/alex/Documents/Github/exercisescsharp/OOP/OOP/obj/Debug/net8.0/refint/OOP.dll
+/Users/alex/Documents/Github/exercisescsharp/OOP/OOP/obj/Debug/net8.0/OOP.pdb
+/Users/alex/Documents/Github/exercisescsharp/OOP/OOP/obj/Debug/net8.0/OOP.genruntimeconfig.cache
+/Users/alex/Documents/Github/exercisescsharp/OOP/OOP/obj/Debug/net8.0/ref/OOP.dll
